@@ -105,20 +105,20 @@
             ],
             "versions": [
                 {
+                    "version": "21.49.5",
+                    "date": "2026-12-07T10:34:00",
+                    "size": 156325581,
+                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YouTubePlus/YouTubePlus_21.49.5_6.0.ipa",
+                    "localizedDescription": "• Updated Tweak to 6.0.1\n• Updated YT build\n• New Download Manager\n• 4KHDR Working",
+                    "minOSVersion": "17.0"
+                },
+                {
                     "version": "21.47.6",
                     "date": "2026-12-02T21:33:00",
                     "size": 154843952,
                     "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YouTubePlus/YouTubePlus_21.47.6_6.0.1.ipa",
                     "localizedDescription": "• Updated Tweak to 6.0.1\n",
                     "minOSVersion": "17.0"
-                },
-                {
-                    "version": "21.44.4",
-                    "date": "2026-11-03T14:57:00",
-                    "size": 151399565,
-                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YouTubePlus/YouTubePlus_21.44.4_6.0.ipa",
-                    "localizedDescription": "• Updated Tweak to 6.0\n• Updated YT build\n",
-                    "minOSVersion": "16.1"
                 }
             ],
             "appPermissions": {
@@ -166,19 +166,19 @@
             ],
             "versions": [
                 {
+                    "version": "9.49.2",
+                    "date": "2026-12-07T10:35:00",
+                    "size": 108787405,
+                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.49.2_2.4.1.ipa",
+                    "localizedDescription": "• Updated YouTube Music Ultimate to 9.49.2\n• Updated tweak to v2.4.1",
+                    "minOSVersion": "16.0"
+                },
+                {
                     "version": "9.47.2",
                     "date": "2026-11-28T03:04:00",
                     "size": 109060371,
                     "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.47.2_2.4.1.ipa",
                     "localizedDescription": "• Updated YouTube Music Ultimate to 9.47.2\n• Updated tweak to v2.4.1",
-                    "minOSVersion": "16.0"
-                },
-                {
-                    "version": "9.44.2",
-                    "date": "2026-11-03T14:57:00",
-                    "size": 106935114,
-                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.44.2_2.4.1.ipa",
-                    "localizedDescription": "• Updated YouTube Music Ultimate to 9.44.2\n• Updated tweak to v2.4.1",
                     "minOSVersion": "16.0"
                 }
             ],
@@ -282,20 +282,20 @@
             "appID": "com.spotify.client"
         },
         {
-            "title": "YouTubePlus Update - 21.47.6\n02/12/2026",
+            "title": "YouTubePlus Update - 21.49.5\n07/12/2026",
             "identifier": "ytplus_update",
             "caption": "YouTubePlus Tweak Updated by Dayanch96",
-            "date": "2026-12-02",
+            "date": "2026-12-07",
             "tintColor": "#F90505",
             "imageURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YouTubePlus/news.png",
             "notify": true,
             "appID": "com.google.ios.youtube"
         },
         {
-            "title": "YTMusic Ultimate Update - 9.47.2\n28/11/2026",
+            "title": "YTMusic Ultimate Update - 9.49.2\n07/12/2026",
             "identifier": "ytmusic_update",
             "caption": "YTMusic Ultimate Tweak Updated by Dayanch96",
-            "date": "2026-11-28",
+            "date": "2026-12-07",
             "tintColor": "#D3675A",
             "imageURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YTMusicUltimate/news.png",
             "notify": true,
