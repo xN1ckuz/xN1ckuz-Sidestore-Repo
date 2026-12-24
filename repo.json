@@ -10,6 +10,7 @@
         "com.spotify.client",
         "com.google.ios.youtube",
         "com.google.ios.youtubemusic",
+        "com.dtl21.Recon-Bolt.widgets",
         "com.burbn.instagram"
     ],
     "apps": [
@@ -206,6 +207,41 @@
             }
         },
         {
+            "name": "Recon Bolt Revived",
+            "bundleIdentifier": "com.dtl21.Recon-Bolt.widgets",
+            "developerName": "TMaume",
+            "subtitle": "2 App IDs - Includes 12 Home & Lock Screen Widgets",
+            "localizedDescription": "Full Recon Bolt Revived app for Valorant (iOS 16.0+), including 12 interactive Home & Lock Screen widgets (supports ALTAppGroups remapping on SideStore/AltStore/iloader and TrollStore). Check your Daily Store & Night Market with local refresh notifications, track Match Stats, RR/MMR, Heat Maps & Act Wrapped, customize Crosshairs (12k+ database), and manage live lobbies.",
+            "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Shared/BundledAssets/app%20icons/AppIconRevived.png",
+            "tintColor": "#1D8BFF",
+            "category": "Utilities",
+            "screenshots": [
+                "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Resources/GitHub/Screenshots/v2.4/career.png",
+                "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Resources/GitHub/Screenshots/v2.4/match-summary.png",
+                "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Resources/GitHub/Screenshots/v2.4/store.png",
+                "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Resources/GitHub/Screenshots/v2.4/loadout.png",
+                "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Resources/GitHub/Screenshots/v2.4/hub.png"
+            ],
+            "versions": [
+                {
+                    "version": "2.7",
+                    "date": "2026-12-23",
+                    "size": 25302477,
+                    "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7/Recon_Bolt-v2.7-Widgets.ipa",
+                    "localizedDescription": "v2.7: Major feature, localization, optimization, and icon update introducing Head-to-Head, Warmup Routine, complete French & Spanish translations, nearly 10× smaller IPAs, the Reveal & Damascus icons, peak Rank icons, and Secret Codes. (2 App IDs build).",
+                    "minOSVersion": "16.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [
+                    "com.apple.security.app-sandbox",
+                    "com.apple.security.application-groups",
+                    "com.apple.security.network.client",
+                    "keychain-access-groups"
+                ]
+            }
+        },
+        {
             "name": "Instagram Plus",
             "bundleIdentifier": "com.burbn.instagram",
             "developerName": "SoCuul",
@@ -300,6 +336,16 @@
             "imageURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YTMusicUltimate/news.png",
             "notify": true,
             "appID": "com.google.ios.youtubemusic"
+        },
+        {
+            "title": "Recon Bolt Update - 2.7\n24/12/2026",
+            "identifier": "reconbolt_update",
+            "caption": "Recon Bolt Revived Updated by TMaume",
+            "date": "2026-12-24",
+            "tintColor": "#1D8BFF",
+            "imageURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/ReconBolt/news.png",
+            "notify": true,
+            "appID": "com.dtl21.Recon-Bolt.widgets"
         },
         {
             "title": "Instagram Plus Update - 418.2.0\n01/03/2026",
