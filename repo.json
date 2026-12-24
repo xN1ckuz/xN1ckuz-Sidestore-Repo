@@ -35,19 +35,19 @@
             ],
             "versions": [
                 {
+                    "version": "9.2.10",
+                    "date": "2026-12-22T09:06:00",
+                    "size": 141282488,
+                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/EeveeSpotify/EeveeSpotify-9.2.10.ipa",
+                    "localizedDescription": "• Spotify 9.2.10 support — main tweak, Pixie (native downloads), custom lyrics button, Liquid Glass action rows, and Automix settings updated for 9.2.10.\n• Pixie Manager 1.4 — native downloads, audio export, and offline-device management for Spotify 9.2.0; offline lyrics are now saved for Pixie-downloaded tracks; Pixie downloads are preserved during cache resets; updates no longer require a clean install.\n• Speed & pitch controls + 15-band equalizer — ported from Vitrine: manual speed/pitch, auto-EQ headphone corrections, saved presets, draggable curve, smooth curve rendering, and a look-ahead limiter to prevent clipping.\n• Premium patching — unlocked queue, on-demand playback, and seeking on Spotify 9.2; consolidated premium product state onto the attribute source.\n• Lyrics — custom lyrics button, romanized Japanese lyrics using Japanese readings, offline lyrics for Pixie downloads.\n• Home filters (opt-in) — hide podcast/video recommendations or reduce Home to shortcuts.\n• Liquid Glass / UI — fixed LG tab bar, custom tabs, settings-gear proportions, and miniplayer artwork insets; masked non-square now-playing video artwork; cleaned up Messages share links.\n• Restored crossfade on Spotify 9.2.2\n• Updated Hysan Easter Egg",
+                    "minOSVersion": "16.1"
+                },
+                {
                     "version": "9.2.2",
                     "date": "2026-12-01T16:39:00",
                     "size": 133326143,
                     "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/EeveeSpotify/EeveeSpotify-9.2.2.ipa",
                     "localizedDescription": "• Spotify 9.2.2 support — main tweak, Pixie (native downloads), custom lyrics button, Liquid Glass action rows, and Automix settings updated for 9.2.2.\n• Pixie Manager 1.4 — native downloads, audio export, and offline-device management for Spotify 9.2.0; offline lyrics are now saved for Pixie-downloaded tracks; Pixie downloads are preserved during cache resets; updates no longer require a clean install.\n• Speed & pitch controls + 15-band equalizer — ported from Vitrine: manual speed/pitch, auto-EQ headphone corrections, saved presets, draggable curve, smooth curve rendering, and a look-ahead limiter to prevent clipping.\n• Premium patching — unlocked queue, on-demand playback, and seeking on Spotify 9.2; consolidated premium product state onto the attribute source.\n• Lyrics — custom lyrics button, romanized Japanese lyrics using Japanese readings, offline lyrics for Pixie downloads.\n• Home filters (opt-in) — hide podcast/video recommendations or reduce Home to shortcuts.\n• Liquid Glass / UI — fixed LG tab bar, custom tabs, settings-gear proportions, and miniplayer artwork insets; masked non-square now-playing video artwork; cleaned up Messages share links.\n• Restored crossfade on Spotify 9.2.2\n• Updated Hysan Easter Egg",
-                    "minOSVersion": "16.1"
-                },
-                {
-                    "version": "9.1.94",
-                    "date": "2026-10-24T16:43:00",
-                    "size": 127401909,
-                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/EeveeSpotify/EeveeSpotify-9.1.94.ipa",
-                    "localizedDescription": "• Updated Spotify to 9.1.94\n• Updated Tweak to v7.0.0\n• OpenSpotifySafariExtension included\n",
                     "minOSVersion": "16.1"
                 }
             ],
@@ -105,19 +105,19 @@
             ],
             "versions": [
                 {
+                    "version": "21.51.1",
+                    "date": "2026-12-21T20:28:00",
+                    "size": 158453359,
+                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YouTubePlus/YouTubePlus_21.51.1_6.0.3.ipa",
+                    "localizedDescription": "• Updated Tweak to 6.0.3\n• Updated YT build\n• New Download Manager\n• 4KHDR Working",
+                    "minOSVersion": "17.0"
+                },
+                {
                     "version": "21.50.4",
                     "date": "2026-12-19T11:33:00",
                     "size": 157818098,
                     "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YouTubePlus/YouTubePlus_21.50.4_6.0.2.ipa",
                     "localizedDescription": "• Updated Tweak to 6.0.2\n",
-                    "minOSVersion": "17.0"
-                },
-                {
-                    "version": "21.49.5",
-                    "date": "2026-12-07T10:34:00",
-                    "size": 156325581,
-                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YouTubePlus/YouTubePlus_21.49.5_6.0.1.ipa",
-                    "localizedDescription": "• Updated Tweak to 6.0.1\n• Updated YT build\n• New Download Manager\n• 4KHDR Working",
                     "minOSVersion": "17.0"
                 }
             ],
@@ -166,21 +166,21 @@
             ],
             "versions": [
                 {
+                    "version": "9.51.1",
+                    "date": "2026-12-21T20:30:00",
+                    "size": 110210824,
+                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.51.1_2.4.1.ipa",
+                    "localizedDescription": "• Updated YouTube Music Ultimate to 9.51.1\n• Updated tweak to v2.4.1",
+                    "minOSVersion": "16.0"
+                },
+                {
                     "version": "9.50.2",
                     "date": "2026-12-19T11:34:00",
                     "size": 109153784,
                     "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.50.2_2.4.1.ipa",
                     "localizedDescription": "• Updated YouTube Music Ultimate to 9.50.2\n• Updated tweak to v2.4.1",
                     "minOSVersion": "16.0"
-                },
-                {
-                    "version": "9.49.2",
-                    "date": "2026-12-07T10:35:00",
-                    "size": 108787405,
-                    "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.49.2_2.4.1.ipa",
-                    "localizedDescription": "• Updated YouTube Music Ultimate to 9.49.2\n• Updated tweak to v2.4.1",
-                    "minOSVersion": "16.0"
-                }
+                }    
             ],
             "appPermissions": {
                 "entitlements": [
@@ -272,30 +272,30 @@
     ],
     "news": [
         {
-            "title": "Spotify Update - 9.2.2\n05/12/2026",
+            "title": "Spotify Update - 9.2.10\n24/12/2026",
             "identifier": "spotify_update",
             "caption": "Spotify Premium Tweak Updated by Eevee",
-            "date": "2026-12-05",
+            "date": "2026-12-24",
             "tintColor": "#1FD362",
             "imageURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/EeveeSpotify/news.png",
             "notify": true,
             "appID": "com.spotify.client"
         },
         {
-            "title": "YouTubePlus Update - 21.50.4\n19/12/2026",
+            "title": "YouTubePlus Update - 21.51.1\n24/12/2026",
             "identifier": "ytplus_update",
             "caption": "YouTubePlus Tweak Updated by Dayanch96",
-            "date": "2026-12-19",
+            "date": "2026-12-24",
             "tintColor": "#F90505",
             "imageURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YouTubePlus/news.png",
             "notify": true,
             "appID": "com.google.ios.youtube"
         },
         {
-            "title": "YTMusic Ultimate Update - 9.50.2\n11/12/2026",
+            "title": "YTMusic Ultimate Update - 9.51.1\n24/12/2026",
             "identifier": "ytmusic_update",
             "caption": "YTMusic Ultimate Tweak Updated by Dayanch96",
-            "date": "2026-12-11",
+            "date": "2026-12-24",
             "tintColor": "#D3675A",
             "imageURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YTMusicUltimate/news.png",
             "notify": true,
